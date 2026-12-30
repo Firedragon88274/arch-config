@@ -95,7 +95,7 @@ hl.bind("SUPER + period", hl.dsp.exec_cmd("walker -m symbols"))
 
 hl.bind("SUPER + slash", hl.dsp.exec_cmd("walker -m unicode"))
 
-hl.bind("SUPER + P", hl.dsp.window.pseudo())
+hl.bind("SUPER + P", hl.dsp.exec_cmd("~/.config/hypr/hyprland-config/scripts/phone.sh"))
 
 -- dwindle
 

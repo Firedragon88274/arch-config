@@ -1,0 +1,1 @@
+scrcpy --window-width=480 --window-height=1040

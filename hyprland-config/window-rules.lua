@@ -55,3 +55,11 @@ hl.window_rule({
 	},
 	idle_inhibit = "fullscreen",
 })
+hl.window_rule({
+	name = "float-scrcpy-phone",
+	match = {
+		class = "scrcpy",
+	},
+	float = true,
+	keep_aspect_ratio = true,
+})
